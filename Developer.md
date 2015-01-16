@@ -1,4 +1,4 @@
-the following listing represents a strict MVC-Architecture
+The following listing represents a strict MVC-Architecture
 
 #### Main - elferraus ####
 
@@ -21,7 +21,7 @@ Contains different classes which are necessary for the game like the IMainStack,
 
 * **Gui**
     * the class for the graphical user interface, it consists of the main Frame GuiTest and the 3 Panels 
-    * DeckPanel, MainArraPanel and MainStackPanel. Similiar to the Tui its addes to the Observer.
+      DeckPanel, MainArraPanel and MainStackPanel. Similiar to the Tui its addes to the Observer.
 
 #### Observer -elferraus.util.Observer ####
 
